@@ -12,7 +12,7 @@ int main(){
 
         asalMi=1;
 
-        for(j=2;j<i;j++){
+        for(j=2;j <= i;j++){
             if(i%j ==0){
                 asalMi = 0;
                 break;
